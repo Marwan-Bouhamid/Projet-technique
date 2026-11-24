@@ -1,0 +1,52 @@
+[
+    {
+        "id": "1",
+        "nom": "chest",
+        "description": "Pectoraux"
+    },
+    {
+        "id": "2",
+        "nom": "legs",
+        "description": "Jambes"
+    },
+    {
+        "id": "0",
+        "nom": "back",
+        "description": "Dos"
+    },
+    {
+        "id": "0",
+        "nom": "ff",
+        "description": "f"
+    },
+    {
+        "id": "1",
+        "nom": "aDSA",
+        "description": "ASD"
+    },
+    {
+        "id": "2",
+        "nom": "m",
+        "description": "sdf"
+    },
+    {
+        "id": "3",
+        "nom": "cca",
+        "description": "sdasd"
+    },
+    {
+        "id": "4",
+        "nom": "fasd",
+        "description": "sdf"
+    },
+    {
+        "id": "5",
+        "nom": "t",
+        "description": "sdf"
+    },
+    {
+        "id": "6",
+        "nom": "sdf",
+        "description": "asdf"
+    }
+]
